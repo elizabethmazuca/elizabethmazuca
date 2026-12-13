@@ -8,7 +8,7 @@
 
 ### 🧐 Interests
 
-- 🎨 UI/UX Design, Product Design, and Frontend Development
+- 🎨 UI/UX Design, Design Engineering, Product Design, and Frontend Development
 
 ### 🧰 My Tool Box
 
