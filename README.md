@@ -1,14 +1,14 @@
-<h1 align="left">Hi I'm Elizabeth, but my friends call me Elzie! 🐣</h1>
+<h1 align="left">Hi I'm Elizabeth, aka Elzie! 🐣</h1>
 
 ### 🧸 About me
 
-- 👾 Product Designer
+- ✏️ Product Designer
 - ⚙️ Previously interned at Skyworks Solutions
 - 💻 California State University Fullerton's College of Computer Science & Engineering
 
 ### 🧐 Interests
 
-🎨 UI/UX Design, Product Design, and Frontend Development
+- 🎨 UI/UX Design, Product Design, and Frontend Development
 
 ### 🧰 My Tool Box
 
