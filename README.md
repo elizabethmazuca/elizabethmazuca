@@ -12,7 +12,7 @@
 
 ### 🧰 My Tool Box
 
-- 📐 Design:Figma, Origami Studio, Rive, Adobe After Effects, Adobe Illustrator, Framer
+- 📐 Design: Figma, Origami Studio, Rive, Adobe After Effects, Adobe Illustrator, Framer
 - 💻 Development: Claude, Cursor, GitHub Copilot, ChatGPT, Visual Studio Code, Google Workspace, HTML/CSS, React.js, Svelte, Tailwind CSS, Python, C++, Raspberry Pi, Git/GitHub
 
 
